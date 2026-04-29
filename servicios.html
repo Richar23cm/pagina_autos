@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - AUTOMOTRIZ DELAN</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+    
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- AOS Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="css/servicios.css">
+</head>
+<body>
+
+<!-- Navbar Mejorado -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <i class="fas fa-car"></i> AUTOMOTRIZ DELAN
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="acerca.html">Acerca de</a></li>
+                <li class="nav-item"><a class="nav-link active" href="servicios.html">Servicios</a></li>
+                <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section Mejorado -->
+<section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container h-100">
+        <div class="row h-100 align-items-center">
+            <div class="col-lg-8 mx-auto text-center text-white">
+                <h1 class="animate__animated animate__fadeInDown" data-aos="fade-down">
+                    Servicios de Excelencia
+                </h1>
+                <p class="lead animate__animated animate__fadeInUp" data-aos="fade-up" data-aos-delay="200">
+                    Ofrecemos los mejores servicios automotrices con tecnología de punta y profesionales certificados
+                </p>
+                <div class="mt-4 animate__animated animate__fadeInUp" data-aos="fade-up" data-aos-delay="400">
+                    <a href="#servicios" class="btn btn-primary btn-lg me-3">
+                        <i class="fas fa-wrench"></i> Nuestros Servicios
+                    </a>
+                    <a href="contacto.html" class="btn btn-outline-light btn-lg">
+                        <i class="fas fa-calendar-alt"></i> Agendar Cita
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-indicator">
+        <i class="fas fa-chevron-down"></i>
+    </div>
+</section>
+
+<!-- Servicios Principales -->
+<section id="servicios" class="services-section py-5">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <p class="section-subtitle">Soluciones completas para tu vehículo</p>
+            <div class="title-line"></div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Servicio 1 -->
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-oil-can"></i>
+                    </div>
+                    <div class="service-image">
+                        <img src="recursos/premiun.jpg" alt="Mantenimiento Premium">
+                    </div>
+                    <div class="service-content">
+                        <h4>Mantenimiento Premium</h4>
+                        <p>Servicio completo de mantenimiento preventivo y correctivo para todas las marcas.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check-circle"></i> Cambio de aceite y filtros</li>
+                            <li><i class="fas fa-check-circle"></i> Revisión de frenos</li>
+                            <li><i class="fas fa-check-circle"></i> Alineación y balanceo</li>
+                        </ul>
+                        <a href="#" class="btn-service">Más información <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio 2 -->
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <div class="service-image">
+                        <img src="recursos/t-spec.jpg" alt="Pintura y Estética">
+                    </div>
+                    <div class="service-content">
+                        <h4>Pintura & Estética</h4>
+                        <p>Renovación completa de la apariencia de tu vehículo con acabados profesionales.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check-circle"></i> Pintura de alta calidad</li>
+                            <li><i class="fas fa-check-circle"></i> Pulido y encerado</li>
+                            <li><i class="fas fa-check-circle"></i> Limpieza de tapicería</li>
+                        </ul>
+                        <a href="#" class="btn-service">Más información <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio 3 -->
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="service-image">
+                        <img src="recursos/nismo.jpg" alt="Diagnóstico Avanzado">
+                    </div>
+                    <div class="service-content">
+                        <h4>Diagnóstico Avanzado</h4>
+                        <p>Tecnología de última generación para detectar fallas con precisión.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check-circle"></i> Escáner computarizado</li>
+                            <li><i class="fas fa-check-circle"></i> Diagnóstico de motor</li>
+                            <li><i class="fas fa-check-circle"></i> Reporte detallado</li>
+                        </ul>
+                        <a href="#" class="btn-service">Más información <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Servicios Adicionales -->
+<section class="additional-services py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="section-title">Servicios Adicionales</h2>
+            <p class="section-subtitle">Todo lo que tu vehículo necesita</p>
+            <div class="title-line"></div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="additional-card">
+                    <i class="fas fa-car-battery"></i>
+                    <h5>Electricidad Automotriz</h5>
+                    <p>Sistema eléctrico, baterías, alternadores y más</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="additional-card">
+                    <i class="fas fa-temperature-low"></i>
+                    <h5>Aire Acondicionado</h5>
+                    <p>Carga de gas, limpieza y reparación</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="additional-card">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <h5>Inyección Electrónica</h5>
+                    <p>Limpieza y calibración de inyectores</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="400">
+                <div class="additional-card">
+                    <i class="fas fa-truck"></i>
+                    <h5>Grúa 24/7</h5>
+                    <p>Asistencia vial las 24 horas</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contador de Estadísticas -->
+<section class="stats-section py-5">
+    <div class="container">
+        <div class="row g-4 text-center">
+            <div class="col-md-3 col-sm-6" data-aos="count-up">
+                <div class="stat-card">
+                    <i class="fas fa-smile"></i>
+                    <h3><span class="counter">5000</span>+</h3>
+                    <p>Clientes Satisfechos</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6" data-aos="count-up" data-aos-delay="100">
+                <div class="stat-card">
+                    <i class="fas fa-tools"></i>
+                    <h3><span class="counter">15000</span>+</h3>
+                    <p>Servicios Realizados</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6" data-aos="count-up" data-aos-delay="200">
+                <div class="stat-card">
+                    <i class="fas fa-star"></i>
+                    <h3><span class="counter">4.9</span>/5</h3>
+                    <p>Calificación Promedio</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6" data-aos="count-up" data-aos-delay="300">
+                <div class="stat-card">
+                    <i class="fas fa-calendar"></i>
+                    <h3><span class="counter">10</span>+</h3>
+                    <p>Años de Experiencia</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonios -->
+<section class="testimonials-section py-5 bg-dark text-white">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="section-title text-white">Lo que dicen nuestros clientes</h2>
+            <div class="title-line bg-white"></div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4" data-aos="fade-right">
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>Excelente servicio, muy profesionales. Recomiendo totalmente Automotriz Delan.</p>
+                    <div class="testimonial-author">
+                        <i class="fas fa-user-circle"></i>
+                        <h6>Carlos Rodríguez</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up">
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>Rápidos, eficientes y con precios justos. Mi auto quedó como nuevo.</p>
+                    <div class="testimonial-author">
+                        <i class="fas fa-user-circle"></i>
+                        <h6>María González</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-left">
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>La mejor opción en la ciudad. Tienen tecnología de punta y personal capacitado.</p>
+                    <div class="testimonial-author">
+                        <i class="fas fa-user-circle"></i>
+                        <h6>Juan Pérez</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="cta-section py-5">
+    <div class="container text-center" data-aos="zoom-in">
+        <h2>¿Listo para el mejor servicio?</h2>
+        <p>Agenda tu cita hoy mismo y recibe atención personalizada</p>
+        <a href="contacto.html" class="btn btn-primary btn-lg">
+            <i class="fas fa-phone-alt"></i> Contactar Ahora
+        </a>
+    </div>
+</section>
+
+<!-- Footer Mejorado -->
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <h5><i class="fas fa-car"></i> AUTOMOTRIZ DELAN</h5>
+                <p>Excelencia en servicios automotrices desde 2016. Comprometidos con la calidad y satisfacción de nuestros clientes.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5>Enlaces Rápidos</h5>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="acerca.html">Acerca de</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5>Horario de Atención</h5>
+                <ul class="hours-list">
+                    <li><i class="far fa-clock"></i> Lunes a Viernes: 8:00 - 20:00</li>
+                    <li><i class="far fa-clock"></i> Sábados: 9:00 - 18:00</li>
+                    <li><i class="far fa-clock"></i> Domingos: Cerrado</li>
+                    <li><i class="fas fa-phone"></i> Tel: (55) 1234-5678</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 AUTOMOTRIZ DELAN. Todos los derechos reservados. | Diseñado con <i class="fas fa-heart"></i> para ti</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js"></script>
+
+<script src="js/servicios.js"></script>
+
+</body>
+</html>
